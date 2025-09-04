@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mzmine-featurelist-explorer"
+version = "0.1.0"
+description = "Analyze and visualize MZmine XML file structures"
+readme = "README.MD"
+license = { text = "MIT" }
+authors = [{ name = "Kai-Michael Kammer" }]
+keywords = [
+    "mzmine",
+    "xml",
+    "mass-spectrometry",
+    "visualization",
+    "bioinformatics",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+requires-python = ">=3.7"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/kaisengit/mzmine-featurelist-explorer"
+Repository = "https://github.com/kaisengit/mzmine-featurelist-explorer"
+Documentation = "https://github.com/kaisengit/mzmine-featurelist-explorer#readme"
+Issues = "https://github.com/kaisengit/mzmine-featurelist-explorer/issues"
+
+[project.optional-dependencies]
+dev = ["jupyter", "notebook"]
+
+[project.scripts]
+mzmine-featurelist-explorer = "mzmine_featurelist_explorer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

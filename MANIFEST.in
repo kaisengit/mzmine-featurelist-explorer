@@ -1,0 +1,6 @@
+include README.MD
+include requirements.txt
+include generate_diagrams.py
+recursive-include src *.py
+recursive-exclude * __pycache__
+recursive-exclude * *.pyc

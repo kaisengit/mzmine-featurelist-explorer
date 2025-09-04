@@ -1,0 +1,7 @@
+# Development dependencies for mzmine_featurelist_explorer
+
+# Jupyter environment (optional, for notebook usage)
+jupyter>=1.0.0
+notebook>=6.4.0
+
+# No runtime dependencies - uses only Python standard library
